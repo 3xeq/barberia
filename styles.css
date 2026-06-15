@@ -1,0 +1,85 @@
+/* Estilos adicionales para la barbería - paleta tierra urbana */
+
+:root {
+    --earth-dark: #2C211F;
+    --earth-brown: #5C4033;
+    --earth-sienna: #8B5E3C;
+    --earth-tan: #C19A6B;
+    --earth-beige: #E8D5B7;
+    --earth-light: #F5EDE0;
+}
+
+/* Mejoras para el formulario de reserva */
+#booking-form input, 
+#booking-form select {
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.time-slot-btn {
+    padding: 10px 12px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border: 2px solid #5C4033;
+    background-color: #2C211F;
+    color: #C19A6B;
+    border-radius: 9999px;
+    transition: all 0.2s ease;
+    min-width: 62px;
+    text-align: center;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.time-slot-btn:hover {
+    background-color: #3C2F2F;
+    border-color: #C19A6B;
+    color: white;
+}
+
+.time-slot-btn.selected {
+    background-color: #8B5E3C;
+    border-color: #8B5E3C;
+    color: #F5EDE0;
+}
+
+.time-slot-btn.booked {
+    background-color: #3C2F2F;
+    color: #5C4033;
+    border-color: #3C2F2F;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+.time-slot-btn.booked:hover {
+    background-color: #3C2F2F;
+    color: #5C4033;
+}
+
+/* Estilo para la lista de reservas */
+.booking-item {
+    background-color: #2C211F;
+    border: 1px solid #5C4033;
+    transition: all 0.2s ease;
+}
+
+.booking-item:hover {
+    border-color: #C19A6B;
+}
+
+/* Video fallback */
+#hero-video {
+    background-color: #2C211F;
+}
+
+/* Ajustes responsivos */
+@media (max-width: 640px) {
+    .hero-title {
+        font-size: 3.5rem;
+        line-height: 1.05;
+    }
+}
+
+/* Sutil efecto para las tarjetas */
+.haircut-card {
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
